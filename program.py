@@ -19,9 +19,3 @@ class Data:
 
         df_fiz.to_csv("individuals.csv", index=False)
         df_yur.to_csv("legal_entitiesyur.csv", index=False)
-
-
-
-
-
-

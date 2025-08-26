@@ -8,7 +8,5 @@ def main():
     df.divide()
     ~df
     
-
-
 if __name__ == "__main__":
     main()
